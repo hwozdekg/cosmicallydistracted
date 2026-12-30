@@ -1,13 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-      content="width=device-width, initial-scale=1.0">
-    <title> Cosmically Distracted </title> 
-  </head>
-  <body>
-    <h1> Get to know yourself </h1>
-    <p> Learn your placements </p>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astrology Lookup</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+h1 { text-align: center; }
+.tabs { display: flex; gap: 8px; margin-bottom: 20px; }
+.tab { flex: 1; padding: 10px; border: 1px solid #ccc; background: #f5f5f5; cursor: pointer; border-radius: 6px; }
+.tab.active { background: #333; color: #fff; border-color: #333; }
+.panel { display: none; }
+.panel.active { display: block; }
+.field { margin-bottom: 12px; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+select { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 15px; }
+button.lookup { width: 100%; padding: 10px; margin-top: 8px; background: #333; color: #fff; border: none; border-radius: 6px; font-size: 15px; cursor: pointer; }
+button.lookup:hover { background: #555; }
+.result { margin-top: 20px; padding: 16px; border: 1px solid #ddd; border-radius: 6px; min-height: 60px; background: #fafafa; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>Astrology Lookup</h1>
+
+<div class="tabs">
+<button class="tab active" data-tab="placements">Placements</button>
+<button class="tab" data-tab="aspects">Aspects</button>
+</div>
+
+<div id="placements" class="panel active">
+<div class="field">
+<label for="p-planet">Planet</label>
+<select id="p-planet"></select>
+</div>
+<div class="field">
+<label for="p-sign">Sign</label>
+<select id="p-sign"></select>
+</div>
+<button class="lookup" id="p-lookup">Look up placement</button>
+</div>
+
+<div id="aspects" class="panel">
+<div class="field">
+<label for="a-planet1">First planet</label>
+<select id="a-planet1"></select>
+</div>
+<div class="field">
+<label for="a-sign1">First sign</label>
+<select id="a-sign1"></select>
+</div>
+<div class="field">
+<label for="a-type">Aspect</label>
+<select id="a-type"></select>
+</div>
+<div class="field">
+<label for="a-planet2">Second planet</label>
+<select id="a-planet2"></select>
+</div>
+<div class="field">
+<label for="a-sign2">Second sign</label>
+<select id="a-sign2"></select>
+</div>
+<button class="lookup" id="a-lookup">Look up aspect</button>
+</div>
+
+<div class="result" id="result">Pick options above and click a lookup button.</div>
+
+<script src="app.js"></script>
+</body>
 </html>
