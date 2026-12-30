@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+h1 { text-align: center; }
+.sentence { font-size: 18px; line-height: 2.2; text-align: center; }
+.sentence select { padding: 6px 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 16px; margin: 0 4px; }
+button { display: block; margin: 20px auto; padding: 10px 24px; background: #333; color: #fff; border: none; border-radius: 6px; font-size: 15px; cursor: pointer; }
+button:hover { background: #555; }
+.result { margin-top: 20px; padding: 16px; border: 1px solid #ddd; border-radius: 6px; min-height: 60px; background: #fafafa; white-space: pre-wrap; }
